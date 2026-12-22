@@ -6,9 +6,7 @@ BSIT graduate (Cum Laude) from [Mapúa Malayan Colleges Laguna](https://mcl.edu.
 
 #### `> activity`
 
-<p align="center">
-  <img src="./metrics.svg" alt="Commit calendar and most used languages" />
-</p>
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar and stats" />
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/BirdBrain34/BirdBrain34/output/snake.svg" alt="Snake eating my contribution graph" />
