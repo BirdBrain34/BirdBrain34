@@ -1,61 +1,44 @@
-# Lance Vincent O. Atendido
-### Software Developer | AR/Game Dev Experience 
+`Backend & Game Systems Developer`
 
-## About Me
-Information Technology graduate with hands-on experience across backend systems, API development, and AR/game development. Comfortable working across the stack from encrypted data pipelines and relational databases to REST APIs and mobile front ends with a growing focus on secure systems design and game/interactive systems. 
+# Hi, I'm Lance. I build backend & game systems.
 
-## Technical Skills
-- **Languages:** Python, C#, C++, Dart, PHP, JavaScript, HTML
-- **Frameworks & Libraries:** Node.js, React, Flutter
-- **API & Data:** REST API, CRUD, JSON
-- **Databases:** MySQL, Oracle SQL
-- **Tools & Environments:** Git, GitHub, Docker, XAMPP
+BSIT graduate (Cum Laude) from [Mapúa Malayan Colleges Laguna](https://mcl.edu.ph/). I worked on backend services and databases, with gameplay projects on the side.
 
-## Experience
-**AR Game Developer Intern — PurpleBug Inc.**
-*Effect House (TikTok AR)*
-- Built a real-time scoring system combining pitch detection and timing-window validation for a karaoke AR filter
-- Implemented object pooling and runtime texture swapping to eliminate instantiation overhead on mobile
-- Refactored lyric-highlighting and win-state logic for maintainability across a multi-song product
+#### `> activity`
 
-## Featured Projects
-**[SapPIIre — Secured Autofill System (Ongoing)](https://github.com/BitACDC/SapPIIre)**
-- Backend infrastructure for a mobile app using QR codes to securely transmit PII, built on a hybrid AES/RSA encryption scheme
-- Implemented authentication and a relational database with security constraints
-- Usability-tested with City Social Welfare and Development (CSWD) staff in Santa Rosa
-- **Tech:** Dart, Flutter, MySQL, Docker
+<p align="center">
+  <img src="./metrics.svg" alt="Commit calendar and most used languages" />
+</p>
 
-**[CCIS House Attendance Tracker 2024](https://github.com/jp-gerona/it115l-final-project)**
-- Web management system for student attendance records
-- Built the full-CRUD API layer connecting an Oracle SQL database to a React frontend
-- **Tech:** React, Node.js, Oracle SQL
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BirdBrain34/BirdBrain34/output/snake.svg" alt="Snake eating my contribution graph" />
+</p>
 
-**[PokedexCards](https://github.com/BirdBrain34/PokedexCards)**
-- Mobile app for tracking Pokémon card collections, backed by a PHP/REST API
-- **Tech:** C#, PHP, MySQL
+#### `> stack`
 
-**[Personify — Social API Clone](https://github.com/BitACDC/Personify)**
-- REST API for a Twitter-style social platform: authentication, posting, and social-graph logic
-- **Tech:** Node.js, REST API, JSON
+<table>
+  <tr>
+    <td><code>Languages</code></td>
+    <td><img src="https://skillicons.dev/icons?i=py,java,cs,cpp,php,dart,js,html,css" alt="Python, Java, C#, C++, PHP, Dart, JavaScript, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td><code>Backend</code></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" /></td>
+  </tr>
+  <tr>
+    <td><code>Databases</code></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,supabase,mysql" alt="PostgreSQL, Supabase, MySQL" /></td>
+  </tr>
+  <tr>
+    <td><code>Web & Mobile</code></td>
+    <td><img src="https://skillicons.dev/icons?i=react,flutter" alt="React, Flutter" /></td>
+  </tr>
+  <tr>
+    <td><code>Tools</code></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,visualstudio,vscode" alt="Git, GitHub, Docker, Kubernetes, Visual Studio, VS Code" /></td>
+  </tr>
+</table>
 
-**[DiceHard](https://github.com/BirdBrain34/DiceHard)**
-- Roguelike game with custom stat systems, game loop, and enemy logic
-- **Tech:** C#
+---
 
-## Achievements & Certifications
-- 1st Place Hackathon Winner, Dean's Lister
-- CCNA (Cisco Certified Network Associate)
-- Ethical Hacking
-- CompTIA Tech+
-- Google Cloud Certification
-- Blockchain Certification
-- Python (CodeChum Certified)
-- TOEIC: 805/990
-
-## Contact
-- **Email:** lanceatendido34@gmail.com
-- **Portfolio:** https://birdbrain34.github.io
-- **LinkedIn:** https://www.linkedin.com/in/lance-atendido-769516401/
-
-## Hobbies & Interests
-Playing video games and reading manga/manhwa
+`>` [Portfolio](https://birdbrain34.github.io) · [LinkedIn](https://www.linkedin.com/in/lance-atendido-769516401/) · [Email](mailto:lanceatendido34@gmail.com)
